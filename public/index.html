@@ -1,139 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tech Legal Partners</title>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="LexNova: asesoría legal, consultas profesionales y conocimiento jurídico.">
+  <title>LexNova | Tu aliado legal</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="topbar"><span id="regionLabel">🌐 Región detectada</span><span id="languageStatus">Traducción automática</span><label class="language-picker"><span data-i18n="language">Idioma</span><select id="languageSelect" aria-label="Language"><option value="auto">Auto</option><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option></select></label></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="LexNova home"><span class="brand-mark">⚖</span><span><b>LexNova</b><small data-i18n="tagline">Tu aliado legal</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home" data-i18n="home">Inicio</a><a href="#about" data-i18n="about">Sobre nosotros</a><a href="#team" data-i18n="team">Nuestro equipo</a><a href="#store" data-i18n="store">Tienda de consultas</a><a href="#payments" data-i18n="payments">Pagos de consultas</a><a href="#contact" data-i18n="contact">Contacto</a>
+    </nav>
+    <button class="cart-shortcut" id="cartShortcut">🛒 <span data-i18n="cart">Carrito</span> <strong id="cartCount">0</strong></button>
+  </header>
 
-<header>
-  <nav>
-    <div >
-      <a href="#"><img src="images/9-280-rgb.png" > class="logo" alt=""></a>
-      Tech Legal</div>
-    <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#consult">Consult</a></li>
-      <li><a href="#store">Store</a></li>
-      <li><a href="#kb">Knowledge Base</a></li>
-      <li><a href="#" onclick="toggleCart()">Cart (<span id="cart-count">0</span>)</a></li>
-    </ul>
-  </nav>
-</header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content"><p class="eyebrow">LEXNOVA · DERECHO CON VISIÓN DE FUTURO</p><h1 data-i18n="heroTitle">Conocimiento legal.<br>Soluciones reales.</h1><p data-i18n="heroText">Consulta, aprende y resuelve tus asuntos legales con acompañamiento profesional.</p><div class="hero-actions"><a class="btn gold" href="#store" data-i18n="explore">Explorar consultas</a><a class="btn outline" href="#about" data-i18n="learn">Conocer LexNova</a></div></div>
+      <div class="hero-note"><span>⚖</span><p data-i18n="heroNote">Asesoría clara para decisiones importantes.</p></div>
+    </section>
 
-<section class="hero" id="home">
-  <h1>Trusted Counsel. Proven Results.</h1>
-  <p>Tech Legal Partners provides strategic legal solutions for individuals and businesses across corporate, family, employment, and litigation matters.</p>
-  <button class="btn" onclick="document.getElementById('consult').scrollIntoView({behavior:'smooth'})">Schedule a Consultation</button>
-</section>
+    <section class="trust-strip"><div>✦ <span data-i18n="trust1">Atención personalizada</span></div><div>✦ <span data-i18n="trust2">Información jurídica organizada</span></div><div>✦ <span data-i18n="trust3">Compra de consultas en línea</span></div><div>✦ <span data-i18n="trust4">Acompañamiento profesional</span></div></section>
 
-<section class="section" id="about">
-  <h2>Our Attorneys</h2>
-  <div class="lawyers">
-    <div class="lawyer-card">
-      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="Alexandra Reed">
-      <h3>Alexandra Reed, Esq.</h3>
-      <div class="title">Founding Partner • Corporate & M&A</div>
-      <p>20+ years advising Fortune 500 companies and startups on mergers, governance, and complex transactions.</p>
-    </div>
-    <div class="lawyer-card">
-      <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="Anderson Rincón">
-      <h3>Anderson Rincón, Esq.</h3>
-      <div class="title">Partner • Intellectual Property & Technology</div>
-      <p>Specializes in patent strategy, trademark protection, and technology licensing.</p>
-    </div>
-    <div class="lawyer-card">
-      <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400" alt="Isabella Torres">
-      <h3>Isabella Torres, Esq.</h3>
-      <div class="title">Partner • Employment & Litigation</div>
-      <p>Leads high-stakes employment disputes and workplace investigations.</p>
-    </div>
-  </div>
-</section>
+    <section class="section about-grid" id="about"><div><p class="eyebrow" data-i18n="aboutEyebrow">QUIÉNES SOMOS</p><h2 data-i18n="aboutTitle">La ley, explicada con claridad.</h2><p data-i18n="aboutText">LexNova conecta a personas y empresas con orientación jurídica práctica, responsable y comprensible. Nuestro enfoque combina experiencia profesional, conocimiento actualizado y herramientas digitales para facilitar el acceso a la asesoría legal.</p><a href="#contact" class="text-link" data-i18n="contactUs">Conversemos →</a></div><div class="about-panel"><div class="big-symbol">§</div><h3 data-i18n="aboutPanelTitle">Criterio jurídico. Trato humano.</h3><p data-i18n="aboutPanelText">Cada caso merece atención, contexto y una ruta de acción transparente.</p></div></section>
 
-<section class="section" id="consult">
-  <h2>Request a Consultation</h2>
-  <div class="form-card" style="max-width: 600px; margin: 0 auto;">
-    <form id="consultForm">
-      <input type="text" id="cName" placeholder="Full Name" required>
-      <input type="email" id="cEmail" placeholder="Email Address" required>
-      <input type="tel" id="cPhone" placeholder="Phone Number">
-      <select id="cArea" required>
-        <option value="">Select Practice Area</option>
-        <option>Corporate / Business</option>
-        <option>Family Law / Estate</option>
-        <option>Employment</option>
-        <option>Intellectual Property</option>
-        <option>Litigation</option>
-        <option>Other</option>
-      </select>
-      <input type="date" id="cDate">
-      <textarea id="cMessage" rows="4" placeholder="Briefly describe your matter"></textarea>
-      <button type="submit" class="btn">Submit Request</button>
-    </form>
-    <p id="consultMsg" style="margin-top:1rem; text-align:center; color:green; display:none;">Thank you. We will contact you within one business day.</p>
-  </div>
-</section>
-
-<section class="section" id="store">
-  <h2>Legal Services Store</h2>
-  <div class="store-grid" id="storeGrid"></div>
-</section>
-
-<div class="cart" id="cart">
-  <h3>Your Cart</h3>
-  <div id="cart-items"></div>
-  <div class="total">Total: $<span id="cart-total">0</span></div>
-  <button class="btn" style="width:100%; margin-top:1rem;" onclick="showCheckout()">Proceed to Payment</button>
-  <button style="width:100%; margin-top:0.5rem; background:#eee; border:none; padding:0.6rem; border-radius:6px; cursor:pointer;" onclick="toggleCart()">Close</button>
-</div>
-
-<div id="checkoutModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); z-index:200; align-items:center; justify-content:center;">
-  <div style="background:white; padding:2rem; border-radius:12px; max-width:420px; width:90%;">
-    <h3>Secure Payment</h3>
-    <form id="paymentForm">
-      <input type="text" id="payName" placeholder="Cardholder Name" required>
-      <input type="email" id="payEmail" placeholder="Email for receipt" required>
-      <input type="text" placeholder="Card Number" maxlength="19" required>
-      <div style="display:flex; gap:0.5rem;">
-        <input type="text" placeholder="MM/YY" style="flex:1;" required>
-        <input type="text" placeholder="CVV" style="flex:1;" maxlength="4" required>
+    <section class="section" id="team"><div class="section-heading"><div><p class="eyebrow" data-i18n="teamEyebrow">NUESTROS PROFESIONALES</p><h2 data-i18n="teamTitle">Un equipo a tu lado</h2></div><p data-i18n="teamSub">Especialistas comprometidos con tus objetivos.</p></div>
+      <div class="team-grid">
+        <article class="lawyer-card"><img src="assets/lawyer-carlos.svg" alt="Retrato profesional del Dr. Carlos Méndez"><div class="lawyer-info"><h3>Dr. Carlos Méndez</h3><p data-i18n="carlosRole">Derecho constitucional y administrativo</p><button class="small-btn profile-btn" data-lawyer="carlos" data-i18n="viewProfile">Ver perfil</button></div></article>
+        <article class="lawyer-card"><img src="assets/lawyer-laura.svg" alt="Retrato profesional de la Dra. Laura Gómez"><div class="lawyer-info"><h3>Dra. Laura Gómez</h3><p data-i18n="lauraRole">Derecho laboral y seguridad social</p><button class="small-btn profile-btn" data-lawyer="laura" data-i18n="viewProfile">Ver perfil</button></div></article>
+        <article class="lawyer-card"><img src="assets/lawyer-andres.svg" alt="Retrato profesional del Dr. Andrés Torres"><div class="lawyer-info"><h3>Dr. Andrés Torres</h3><p data-i18n="andresRole">Derecho penal y contratación</p><button class="small-btn profile-btn" data-lawyer="andres" data-i18n="viewProfile">Ver perfil</button></div></article>
       </div>
-      <button type="submit" class="btn">Pay $<span id="pay-amount">0</span></button>
-    </form>
-    <button style="margin-top:0.5rem; width:100%;" onclick="document.getElementById('checkoutModal').style.display='none'">Cancel</button>
-    <p id="payMsg" style="color:green; text-align:center; margin-top:1rem; display:none;">Payment successful! Order saved.</p>
-  </div>
-</div>
+    </section>
 
-<section class="section kb-section" id="kb">
-  <h2>Knowledge Base</h2>
-  <p style="text-align:center; margin-bottom:2rem;">Ask the chatbot for details on products, consulting themes, or how to use the site. Expandable topics below are also available.</p>
-  <div id="kbList"></div>
-</section>
+    <section class="section store-section" id="store"><div class="section-heading"><div><p class="eyebrow" data-i18n="storeEyebrow">SERVICIOS PROFESIONALES</p><h2 data-i18n="storeTitle">Tienda de consultas</h2></div><p data-i18n="storeSub">Selecciona el tipo de orientación que necesitas.</p></div><div class="store-layout"><div class="product-grid" id="productGrid"></div><aside class="cart-panel" id="cartPanel"><div class="cart-head"><h3 data-i18n="yourCart">Tu carrito</h3><span>🛒</span></div><div id="cartItems" class="cart-items"><p class="muted" data-i18n="emptyCart">Tu carrito está vacío.</p></div><div class="cart-total"><span data-i18n="total">Total</span><strong id="cartTotal">$0</strong></div><button class="btn gold full" id="checkoutBtn" data-i18n="goPay">Continuar al pago</button><p class="fine" data-i18n="cartFine">La compra confirma una solicitud; la cita se coordina posteriormente.</p></aside></div></section>
 
-<div class="chat-btn" onclick="toggleChat()">💬</div>
-<div class="chat-window" id="chatWindow">
-  <div class="chat-header">
-    Lexi – Legal Assistant
-    <span onclick="toggleChat()" style="cursor:pointer;">✕</span>
-  </div>
-  <div class="chat-messages" id="chatMessages">
-    <div class="message bot">Hello! I’m Lexi. I can explain our law products, consulting options, and how to use this website. What would you like to know?</div>
-  </div>
-  <div class="chat-input">
-    <input type="text" id="chatInput" placeholder="Ask about products, consulting, or the site..." onkeypress="if(event.key==='Enter') sendMessage()">
-    <button onclick="sendMessage()">Send</button>
-  </div>
-</div>
+    <section class="section knowledge-section" id="knowledge"><div class="section-heading"><div><p class="eyebrow" data-i18n="knowledgeEyebrow">ORIENTACIÓN INICIAL</p><h2 data-i18n="knowledgeTitle">Base de conocimiento jurídico</h2></div><p data-i18n="knowledgeSub">Consulta temas generales y encuentra información de referencia.</p></div><div class="knowledge-layout"><div class="knowledge-search"><div class="search-row"><input id="knowledgeSearch" data-i18n-placeholder="searchPlaceholder" placeholder="Buscar un tema jurídico…"><button class="btn navy" id="searchKnowledge" data-i18n="search">Buscar</button></div><div class="topic-chips"><button data-topic="laboral">Derecho laboral</button><button data-topic="familia">Familia</button><button data-topic="contratos">Contratos</button><button data-topic="consumidor">Consumidor</button><button data-topic="penal">Derecho penal</button></div><div id="knowledgeResults" class="knowledge-results"><p class="muted" data-i18n="knowledgeHint">Busca una palabra o selecciona un tema para ver artículos.</p></div></div><div class="knowledge-callout"><span>§</span><h3 data-i18n="knowledgeCallout">Entender tus derechos es el primer paso.</h3><p data-i18n="knowledgeCalloutText">Información general, sin sustituir el análisis de tu caso.</p><button class="btn outline" id="askBot" data-i18n="askAssistant">Preguntar al asistente</button></div></div></section>
 
-<footer>
-  <p>© 2026 Tech Legal Partners. All rights reserved.</p>
-</footer>
+    <section class="section payment-section" id="payments"><div><p class="eyebrow" data-i18n="paymentEyebrow">PAGOS EN LÍNEA</p><h2 data-i18n="paymentTitle">Paga tu consulta de forma sencilla</h2><p data-i18n="paymentText">Revisa tu carrito, confirma los datos de contacto y continúa con el proveedor de pagos configurado por LexNova.</p><ul><li data-i18n="pay1">Resumen de los servicios seleccionados</li><li data-i18n="pay2">Confirmación de correo y teléfono</li><li data-i18n="pay3">Integración preparada para pasarela de pago</li></ul></div><form id="paymentForm" class="payment-card"><h3 data-i18n="paymentDetails">Datos para la solicitud</h3><label data-i18n="fullName">Nombre completo<input name="name" required autocomplete="name"></label><label data-i18n="email">Correo electrónico<input name="email" type="email" required autocomplete="email"></label><label data-i18n="phone">Teléfono<input name="phone" required autocomplete="tel"></label><label data-i18n="notes">Resumen de tu consulta<textarea name="notes" rows="3"></textarea></label><div class="payment-summary"><span data-i18n="amountDue">Valor a pagar</span><strong id="paymentTotal">$0</strong></div><button class="btn gold full" type="submit" data-i18n="requestPayment">Solicitar pago seguro</button><p class="fine" data-i18n="paymentDemo">Demo: no se realiza ningún cobro real. Configura una pasarela antes de publicar.</p><div id="paymentMessage" role="status"></div></form></section>
 
-<script src="script.js"></script>
-</body>
-</html>
+    <section class="section contact-section" id="contact"><div><p class="eyebrow" data-i18n="contactEyebrow">HABLEMOS</p><h2 data-i18n="contactTitle">Cuéntanos cómo podemos ayudarte.</h2><p data-i18n="contactText">Déjanos tus datos y el equipo LexNova se pondrá en contacto contigo.</p><p>✉️ contacto@lexnova.example<br>☎️ +57 300 123 4567</p></div><form id="contactForm" class="contact-form"><input required name="name" data-i18n-placeholder="yourName" placeholder="Tu nombre"><input required name="email" type="email" placeholder="Email"><textarea required name="message" rows="4" data-i18n-placeholder="yourMessage" placeholder="¿En qué podemos ayudarte?"></textarea><button class="btn navy" data-i18n="sendMessage">Enviar mensaje</button><p id="contactMessage" role="status"></p></form></section>
+  </main>
+
+  <footer id="footer"><div class="footer-main"><div class="footer-brand"><div class="brand-mark">⚖</div><div><b>LexNova</b><small data-i18n="tagline">Tu aliado legal</small></div></div><div><h4 data-i18n="quickLinks">Enlaces rápidos</h4><a href="#home" data-i18n="home">Inicio</a><a href="#team" data-i18n="team">Nuestro equipo</a><a href="#store" data-i18n="store">Tienda de consultas</a><a href="#knowledge" data-i18n="knowledgeTitle">Base de conocimiento</a></div><div><h4 data-i18n="followUs">Síguenos</h4><div class="socials"><a href="https://www.facebook.com/" aria-label="Facebook">f</a><a href="https://www.instagram.com/" aria-label="Instagram">◎</a><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="https://www.youtube.com/" aria-label="YouTube">▶</a><a href="https://x.com/" aria-label="X">𝕏</a></div></div><div><h4 data-i18n="contact">Contacto</h4><p>contacto@lexnova.example</p><p>+57 300 123 4567</p></div></div><div class="footer-bottom">© <span id="year"></span> LexNova. <span data-i18n="rights">Todos los derechos reservados.</span> <a href="#contact" data-i18n="privacy">Privacidad y términos</a></div></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open legal assistant">✦</button>
+  <aside class="chat-widget" id="chatWidget" aria-label="LexNova assistant"><div class="chat-header"><div><b>✦ LexNova</b><small data-i18n="assistantLabel">Asistente legal</small></div><button id="closeChat" aria-label="Close chat">×</button></div><div class="chat-messages" id="chatMessages"><div class="bot-message" data-i18n="welcomeBot">¡Hola! Soy el asistente LexNova. Puedo ayudarte a encontrar consultas, navegar el sitio y revisar nuestra base jurídica general.</div></div><div class="chat-suggestions"><button data-question="¿Qué consultas ofrecen?">Consultas</button><button data-question="¿Qué información tienen sobre derecho laboral?">Derecho laboral</button><button data-question="¿Cómo funciona el pago?">Pagos</button></div><form id="chatForm" class="chat-input"><input id="chatInput" data-i18n-placeholder="chatPlaceholder" placeholder="Escribe tu pregunta…" autocomplete="off"><button aria-label="Send">➤</button></form></aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
