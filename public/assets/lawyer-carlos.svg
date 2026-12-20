@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="850" viewBox="0 0 720 850">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#9aa9b7"/><stop offset="1" stop-color="#e8edf0"/></linearGradient><linearGradient id="suit" x2="1" y2="1"><stop stop-color="#243c55"/><stop offset="1" stop-color="#101f32"/></linearGradient></defs>
+<rect width="720" height="850" fill="url(#bg)"/><rect x="35" y="35" width="650" height="780" rx="18" fill="#ffffff" opacity=".12"/>
+<path d="M90 850 Q110 590 270 555 L450 555 Q610 590 630 850Z" fill="url(#suit)"/>
+<path d="M270 560 L360 690 L450 560 L410 850 L310 850Z" fill="#f7f5f0"/><path d="M330 650 L390 650 L415 850 L305 850Z" fill="#b58a42"/>
+<ellipse cx="360" cy="360" rx="150" ry="190" fill="#d4a37d"/><path d="M210 340 Q185 150 350 145 Q535 140 515 345 Q470 265 420 250 Q335 280 245 250Z" fill="#1e2e42"/>
+<path d="M240 370 Q225 540 360 560 Q490 535 480 370 Q460 500 360 505 Q270 500 240 370Z" fill="#d4a37d"/>
+<ellipse cx="305" cy="370" rx="13" ry="9" fill="#243244"/><ellipse cx="415" cy="370" rx="13" ry="9" fill="#243244"/><path d="M330 445 Q360 460 390 445" fill="none" stroke="#8e5147" stroke-width="8" stroke-linecap="round"/>
+<path d="M260 325 Q300 295 335 325 M390 325 Q425 295 460 325" fill="none" stroke="#1e2e42" stroke-width="16" stroke-linecap="round"/>
+<path d="M280 585 L360 690 L440 585" fill="none" stroke="#fff" stroke-width="5" opacity=".7"/>
+<text x="360" y="790" text-anchor="middle" font-family="Arial" font-size="25" fill="#ffffff" opacity=".8">LEXNOVA · ABOGADOS</text></svg>
